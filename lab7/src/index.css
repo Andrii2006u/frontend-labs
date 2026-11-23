@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px 40px;
+}
+
+button {
+  padding: 6px 14px;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+.buttons {
+  margin-top: 10px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  width: 220px;
+  border: 1px solid #999;
+  padding: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+}
+
+.price {
+  font-weight: bold;
+}

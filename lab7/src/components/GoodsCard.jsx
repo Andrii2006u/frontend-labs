@@ -1,0 +1,11 @@
+function GoodsCard(props) {
+  return (
+    <div className="card">
+      <img src={props.photo} alt={props.name} />
+      <h4>{props.name}</h4>
+      <p className="price">{props.price} грн</p>
+    </div>
+  )
+}
+
+export default GoodsCard

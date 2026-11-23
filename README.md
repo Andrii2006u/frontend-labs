@@ -9,3 +9,4 @@
 - lab4 - JavaScript, DOM
 - lab5 - події, регулярні вирази
 - lab6 - fetch, promise, JSON
+- lab7 - React (запуск: `cd lab7`, `npm install`, `npm run dev`; зібрана версія в lab7/dist)
