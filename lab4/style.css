@@ -1,0 +1,14 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px 40px;
+}
+
+.buttons {
+    margin-top: 10px;
+}
+
+button {
+    padding: 6px 14px;
+    margin-right: 6px;
+    cursor: pointer;
+}
