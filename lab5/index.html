@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Лабораторна робота 5. Події та регулярні вирази">
+    <title>Сергіюк А.Ю., ІА-42, лаб. 5, варіант 5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Завдання 1. Форма з перевіркою</h1>
+
+    <form id="myForm" novalidate>
+        <div class="row" id="row-pib">
+            <label for="pib">ПІБ</label>
+            <input type="text" id="pib" placeholder="Сергіюк А.Ю.">
+        </div>
+        <div class="row" id="row-faculty">
+            <label for="faculty">Факультет</label>
+            <input type="text" id="faculty" placeholder="ФІОТ">
+        </div>
+        <div class="row" id="row-birth">
+            <label for="birth">Дата народж.</label>
+            <input type="text" id="birth" placeholder="24.11.2006">
+        </div>
+        <div class="row" id="row-address">
+            <label for="address">Адреса</label>
+            <input type="text" id="address" placeholder="м. 043000">
+        </div>
+        <div class="row" id="row-email">
+            <label for="email">e-mail</label>
+            <input type="text" id="email" placeholder="andrii@gmail.com">
+        </div>
+        <button type="submit">Перевірити</button>
+    </form>
+
+    <h1>Завдання 2. Таблиця 6x6</h1>
+
+    <p>
+        Колір для click і dblclick:
+        <input type="color" id="palette" value="#ff0000">
+    </p>
+
+    <table id="myTable"></table>
+
+    <script src="script.js"></script>
+</body>
+</html>

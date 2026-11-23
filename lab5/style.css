@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px 40px;
+}
+
+.row {
+    margin-bottom: 8px;
+    padding: 4px;
+}
+
+.row label {
+    display: inline-block;
+    width: 120px;
+}
+
+.row input {
+    padding: 4px;
+    width: 220px;
+}
+
+/* рядок з помилкою */
+.error {
+    background-color: #ffc9c9;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td {
+    width: 50px;
+    height: 50px;
+    border: 1px solid black;
+    text-align: center;
+    cursor: pointer;
+}
