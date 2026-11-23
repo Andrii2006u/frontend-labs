@@ -6,3 +6,6 @@
 - lab1 - HTML5, сторінка про автора
 - lab2 - таблиці, CSS, position
 - lab3 - блочна верстка (float і flex)
+- lab4 - JavaScript, DOM
+- lab5 - події, регулярні вирази
+- lab6 - fetch, promise, JSON
