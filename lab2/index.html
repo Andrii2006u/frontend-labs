@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Сергіюк А.Ю., ІА-42, лаб. 2, варіант 5</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 700px;
+        }
+        td {
+            border: 2px solid black;
+            padding: 12px;
+            height: 30px;
+        }
+        /* nn = 05, тому кольори #058f8f і #f5f505 */
+        .row1 {
+            background-color: #058f8f;
+            color: #ffffff;
+        }
+        .row2 {
+            background-color: #f5f505;
+            color: #222222;
+        }
+        /* при наведенні кольори міняються місцями */
+        .row1:hover {
+            background-color: #f5f505;
+            color: #222222;
+        }
+        .row2:hover {
+            background-color: #058f8f;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr class="row1">
+            <td>Сергіюк</td>
+            <td colspan="2">Андрій</td>
+            <td>Юрійович</td>
+        </tr>
+        <tr class="row2">
+            <td rowspan="2">ІА-42</td>
+            <td rowspan="2">Лаб. 2</td>
+            <td>Варіант 5</td>
+            <td rowspan="2"></td>
+        </tr>
+        <tr class="row2">
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td colspan="2"></td>
+            <td></td>
+        </tr>
+    </table>
+
+    <div class="circles">
+        <div class="circle red"></div>
+        <div class="circle blue"></div>
+        <div class="circle green"></div>
+    </div>
+</body>
+</html>
