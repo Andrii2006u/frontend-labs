@@ -10,3 +10,4 @@
 - lab5 - події, регулярні вирази
 - lab6 - fetch, promise, JSON
 - lab7 - React (запуск: `cd lab7`, `npm install`, `npm run dev`; зібрана версія в lab7/dist)
+- lab8 - верстка сайту за зразком (варіант 5, Quantum), адаптивний дизайн
